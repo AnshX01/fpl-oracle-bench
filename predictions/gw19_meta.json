@@ -1,0 +1,95 @@
+{
+  "gameweek": 19,
+  "exported_at_utc": "2026-12-31T05:16:31.731780+00:00",
+  "source_frozen_at_utc": "2026-12-31T05:16:28.973809+00:00",
+  "deadline_utc": "2027-01-01T18:30:00Z",
+  "hours_before_deadline_at_export": 37.22,
+  "model_version": "v2026.12.29.0516",
+  "manifest_hash": "06a405b3c075ffa34c9bef26961ce7eeb1677fd694278a5664d433d81ae01918",
+  "snapshot_id": "fbc96b96b039941bd2f9a842ae7f1b7a7be7f7040621d07f5c9b540edecfc390",
+  "player_count": 695,
+  "players_with_fixture": 695,
+  "csv_sha256": "a4e164fa8d8543429e182d965849e7f67a30237529705f9a4ad3737848966aeb",
+  "top_10_by_xp": [
+    {
+      "element_id": 411,
+      "web_name": "Haaland",
+      "team": "MCI",
+      "pos": "FWD",
+      "now_cost": 15.9,
+      "xp": 6.269
+    },
+    {
+      "element_id": 15,
+      "web_name": "\u00d8degaard",
+      "team": "ARS",
+      "pos": "MID",
+      "now_cost": 6.9,
+      "xp": 5.73
+    },
+    {
+      "element_id": 480,
+      "web_name": "Gibbs-White",
+      "team": "NFO",
+      "pos": "MID",
+      "now_cost": 7.9,
+      "xp": 5.613
+    },
+    {
+      "element_id": 379,
+      "web_name": "Isak",
+      "team": "LIV",
+      "pos": "FWD",
+      "now_cost": 9.1,
+      "xp": 5.605
+    },
+    {
+      "element_id": 26,
+      "web_name": "Havertz",
+      "team": "ARS",
+      "pos": "FWD",
+      "now_cost": 7.6,
+      "xp": 5.437
+    },
+    {
+      "element_id": 368,
+      "web_name": "Szoboszlai",
+      "team": "LIV",
+      "pos": "MID",
+      "now_cost": 6.9,
+      "xp": 5.353
+    },
+    {
+      "element_id": 154,
+      "web_name": "Palmer",
+      "team": "CHE",
+      "pos": "MID",
+      "now_cost": 9.5,
+      "xp": 5.23
+    },
+    {
+      "element_id": 40,
+      "web_name": "Rogers",
+      "team": "CHE",
+      "pos": "MID",
+      "now_cost": 8.1,
+      "xp": 5.157
+    },
+    {
+      "element_id": 366,
+      "web_name": "Wirtz",
+      "team": "LIV",
+      "pos": "MID",
+      "now_cost": 8.0,
+      "xp": 5.145
+    },
+    {
+      "element_id": 4,
+      "web_name": "Gabriel",
+      "team": "ARS",
+      "pos": "DEF",
+      "now_cost": 8.4,
+      "xp": 5.128
+    }
+  ]
+}

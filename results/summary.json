@@ -1,0 +1,124 @@
+{
+  "all_available": {
+    "fpl_oracle": {
+      "gws": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "n_gws": 12,
+      "avg_rmse_sel1": 3.2436,
+      "avg_mae_sel1": 2.2729,
+      "avg_rmse_all": 2.105,
+      "avg_mae_all": 1.1031,
+      "avg_ndcg15": 0.3802,
+      "avg_top15_acc": 0.1333,
+      "total_fh_pts": 730,
+      "avg_fh_pts": 60.83
+    },
+    "official_ep_next": {
+      "gws": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "n_gws": 11,
+      "avg_rmse_sel1": 3.4854,
+      "avg_mae_sel1": 2.3758,
+      "avg_rmse_all": 2.2531,
+      "avg_mae_all": 1.132,
+      "avg_ndcg15": 0.3365,
+      "avg_top15_acc": 0.103,
+      "total_fh_pts": 590,
+      "avg_fh_pts": 53.64
+    },
+    "fpl_forecast": {
+      "gws": [
+        17,
+        18
+      ],
+      "n_gws": 2,
+      "avg_rmse_sel1": 3.2484,
+      "avg_mae_sel1": 2.263,
+      "avg_rmse_all": 2.0466,
+      "avg_mae_all": 1.0496,
+      "avg_ndcg15": 0.4466,
+      "avg_top15_acc": 0.1667,
+      "total_fh_pts": 133,
+      "avg_fh_pts": 66.5
+    }
+  },
+  "paired_gw8_18": {
+    "fpl_oracle": {
+      "n_gws": 11,
+      "gws": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "avg_rmse_sel1": 3.2542,
+      "avg_mae_sel1": 2.281,
+      "avg_rmse_all": 2.1111,
+      "avg_mae_all": 1.1072,
+      "avg_ndcg15": 0.3756,
+      "avg_top15_acc": 0.1333,
+      "total_fh_pts": 653,
+      "avg_fh_pts": 59.36,
+      "rmse_sel1_wins": 10,
+      "mae_sel1_wins": 10,
+      "fh_wins": 6
+    },
+    "official_ep_next": {
+      "n_gws": 11,
+      "gws": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "avg_rmse_sel1": 3.4854,
+      "avg_mae_sel1": 2.3758,
+      "avg_rmse_all": 2.2531,
+      "avg_mae_all": 1.132,
+      "avg_ndcg15": 0.3365,
+      "avg_top15_acc": 0.103,
+      "total_fh_pts": 590,
+      "avg_fh_pts": 53.64,
+      "rmse_sel1_wins": 1,
+      "mae_sel1_wins": 1,
+      "fh_wins": 5
+    }
+  }
+}
